@@ -1,0 +1,309 @@
+{
+  "description": "Public summary of VolMax Grid Witness S0 results on three real BESS datasets (20 Nov 2026). Values copied from the private workbench reports; nothing re-executed. Exploratory, not independently reviewed.",
+  "epfl": {
+    "dataset": "DESL-EPFL Point-on-wave Data of EPFL campus Distribution Network",
+    "repository": "https://github.com/DESL-EPFL/Point-on-wave-Data-of-EPFL-campus-Distribution-Network",
+    "commit": "048fe92d4a58fd728d7b41c8a084f52a7b09b96e",
+    "license": "none declared by upstream",
+    "sampling_hz": 50000,
+    "capture_s": 2,
+    "method_note": "Observed change = difference of medians of 20 ms-averaged three-phase active power in fixed windows [0.10, 0.30) s and [1.75, 1.95) s; rise 10-90 % from waveform-derived onset. Time is relative to the first sample.",
+    "captures": [
+      {
+        "capture": "BESS_idle",
+        "protocol_step_kw": 0,
+        "observed_change_kw": 2.197,
+        "rise_10_90_s": null,
+        "late_window_drift_kw": 0.855301,
+        "settled_within_2pct_across_late_windows": false,
+        "source_sha256": "244aded8968ef840e39b058197a3121843481bf99968eac333545bd51fc8dc49",
+        "contract_claim": "ABSTAIN"
+      },
+      {
+        "capture": "BESS_0_to_m200",
+        "protocol_step_kw": -200,
+        "observed_change_kw": -201.659,
+        "rise_10_90_s": 0.3666,
+        "late_window_drift_kw": 1.914279,
+        "settled_within_2pct_across_late_windows": true,
+        "source_sha256": "3e3306d0e4c35895a317b89076f8fe23f5a8a5217620386898177cf024c440b7",
+        "contract_claim": "ABSTAIN"
+      },
+      {
+        "capture": "BESS_0_to_p200",
+        "protocol_step_kw": 200,
+        "observed_change_kw": 197.435,
+        "rise_10_90_s": 0.44872,
+        "late_window_drift_kw": 7.622487,
+        "settled_within_2pct_across_late_windows": false,
+        "source_sha256": "781f97a53a37ddefc64abd0e7b7625ca8bd88d4aab3f02c4d5a4e0de9ba42924",
+        "contract_claim": "ABSTAIN"
+      },
+      {
+        "capture": "BESS_0_to_m500",
+        "protocol_step_kw": -500,
+        "observed_change_kw": -479.25,
+        "rise_10_90_s": 0.44568,
+        "late_window_drift_kw": 4.669209,
+        "settled_within_2pct_across_late_windows": true,
+        "source_sha256": "2dc779aba916ba2bd66301ec7abdfdfd5ee189bbdb61f1bfe7c9909698a36764",
+        "contract_claim": "ABSTAIN"
+      },
+      {
+        "capture": "BESS_0_to_p500",
+        "protocol_step_kw": 500,
+        "observed_change_kw": 490.625,
+        "rise_10_90_s": 0.84112,
+        "late_window_drift_kw": 3.95646,
+        "settled_within_2pct_across_late_windows": true,
+        "source_sha256": "3365b9dc0b671c7d3260a2830ca4de1a0fd5901dc283f96278f285c8a7779d2e",
+        "contract_claim": "ABSTAIN"
+      },
+      {
+        "capture": "BESS_m500_to_p500",
+        "protocol_step_kw": 1000,
+        "observed_change_kw": 981.957,
+        "rise_10_90_s": 0.78412,
+        "late_window_drift_kw": 11.591351,
+        "settled_within_2pct_across_late_windows": true,
+        "source_sha256": "462ffebbeeb2405517db6cfed2c2ac371322e44f7b6d2acfcc7e0b7629fde44d",
+        "contract_claim": "ABSTAIN"
+      }
+    ],
+    "averaging_robustness_kw": "independent 20 ms block averaging agrees with the sliding average within 0.072-0.650 kW across the 5 step captures"
+  },
+  "aemo": {
+    "unit": "BLYTHB1",
+    "source": "AEMO public NEXT_DAY_FPPMW archive",
+    "source_file": "PUBLIC_NEXT_DAY_FPPMW_20261120_0000000549559132.zip",
+    "source_sha256": "06d5cbb80fd159ffbf6da0fdf647f792cb41eed4f7cdb9d38a17640c7daccae2",
+    "period_nem": [
+      "2026-11-19 04:00:04",
+      "2026-11-19 16:00:00"
+    ],
+    "rows": 10800,
+    "quality_flags": {
+      "-1": 0,
+      "0": 0,
+      "1": 9966,
+      "2": 834
+    },
+    "max_abs_difference_mw": 93.86,
+    "at": {
+      "timestamp_nem": "2026-11-19 13:48:52",
+      "measured_mw": -39.22,
+      "reference_mw": 54.64
+    },
+    "mean_abs_difference_mw": 3.086,
+    "descriptive_episodes_outside_illustrative_1mw_band": 317,
+    "note": "Descriptive episodes, not confirmed faults or failed performance. SCHEDULED_MW is an FPP reference trajectory, not an EMS command; measurement is unit SCADA, not independent PCC.",
+    "contract_verdict": "ABSTAIN",
+    "reasons": [
+      "FPP_REFERENCE_NOT_DEVICE_COMMAND",
+      "SCADA_NOT_INDEPENDENT_PCC",
+      "NO_CONTRACT_TOLERANCE_OR_MEASUREMENT_UNCERTAINTY",
+      "NO_PCS_BMS_EVENT_LEDGER"
+    ]
+  },
+  "m5bat": {
+    "dataset": "RWTH Aachen ISEA M5BAT trading-schedule dataset",
+    "doi": "10.18154/RWTH-2025-06555",
+    "license": "CC BY 4.0",
+    "tests": [
+      {
+        "test": "test_2",
+        "rows_1s": 259201,
+        "schedule_blocks_15min": 288,
+        "measurement_period": [
+          "2024-05-28 12:00:00",
+          "2024-05-31 12:00:00"
+        ],
+        "schedule_period": [
+          "2024-05-28 12:00:00",
+          "2024-05-31 11:45:00"
+        ],
+        "bms_zero_soc_dropout_rows": 0,
+        "alignment": {
+          "pearson_r_shift_0": 0.999851,
+          "rmse_kw_shift_0": 23.228,
+          "pearson_r_shift_plus_60min": 0.342,
+          "pearson_r_shift_minus_60min": 0.34
+        },
+        "pcc_vs_inverter_sum": {
+          "mae_kw_lag_0s": 16.3917,
+          "mae_kw_inverters_lag_1s": 15.8784
+        },
+        "screening": {
+          "illustrative_band_kw": 50.0,
+          "full_block_exceedances": 7,
+          "full_block_p95_abs_err_kw": 34.114,
+          "after_first_30s_exceedances": 2,
+          "after_first_30s_p95_abs_err_kw": 2.1876,
+          "blocks": [
+            {
+              "block": 160,
+              "classification": "RAMP_DEPENDENT_POLARITY_REVERSAL",
+              "full_block_error_kw": 76.09,
+              "after_first_30s_error_kw": 2.43,
+              "end_soc_pct": 87.87
+            },
+            {
+              "block": 244,
+              "classification": "HIGH_SOC_CHARGING_TAPER",
+              "full_block_error_kw": 196.44,
+              "after_first_30s_error_kw": 203.23,
+              "end_soc_pct": 92.85
+            },
+            {
+              "block": 256,
+              "classification": "COMBINED_RAMP_AND_HIGH_SOC_TAPER",
+              "full_block_error_kw": 138.82,
+              "after_first_30s_error_kw": 66.43,
+              "end_soc_pct": 90.58
+            },
+            {
+              "block": 260,
+              "classification": "RAMP_DEPENDENT_POLARITY_REVERSAL",
+              "full_block_error_kw": 70.85,
+              "after_first_30s_error_kw": 0.91,
+              "end_soc_pct": 89.45
+            },
+            {
+              "block": 268,
+              "classification": "RAMP_DEPENDENT_POLARITY_REVERSAL",
+              "full_block_error_kw": -76.23,
+              "after_first_30s_error_kw": 0.62,
+              "end_soc_pct": 24.05
+            },
+            {
+              "block": 276,
+              "classification": "RAMP_DEPENDENT_POLARITY_REVERSAL",
+              "full_block_error_kw": -74.3,
+              "after_first_30s_error_kw": 0.57,
+              "end_soc_pct": 24.75
+            },
+            {
+              "block": 284,
+              "classification": "RAMP_DEPENDENT_POLARITY_REVERSAL",
+              "full_block_error_kw": -75.98,
+              "after_first_30s_error_kw": 0.5,
+              "end_soc_pct": 45.85
+            }
+          ]
+        },
+        "contract_verdict": "ABSTAIN",
+        "reasons": [
+          "NO_ACCEPTED_FAT_SAT_CONTRACT",
+          "TOTAL_MEASUREMENT_UNCERTAINTY_NOT_ESTABLISHED",
+          "RAMP_TRANSITION_WINDOW_CONTRACT_AMBIGUITY",
+          "TIMEZONE_HEADER_METADATA_CONFLICT"
+        ]
+      },
+      {
+        "test": "test_1",
+        "rows_1s": 259201,
+        "schedule_blocks_15min": 288,
+        "measurement_period": [
+          "2023-08-14 12:00:00",
+          "2023-08-17 12:00:00"
+        ],
+        "schedule_period": [
+          "2022-10-05 00:00:00",
+          "2022-10-07 23:45:00"
+        ],
+        "bms_zero_soc_dropout_rows": 9745,
+        "alignment": {
+          "pearson_r_shift_0": 0.998045,
+          "rmse_kw_shift_0": 75.667,
+          "pearson_r_shift_plus_60min": 0.372,
+          "pearson_r_shift_minus_60min": 0.384
+        },
+        "pcc_vs_inverter_sum": {
+          "mae_kw_lag_0s": 17.296,
+          "mae_kw_inverters_lag_1s": 16.742
+        },
+        "screening": {
+          "illustrative_band_kw": 50.0,
+          "full_block_exceedances": 9,
+          "full_block_p95_abs_err_kw": 28.2869,
+          "after_first_30s_exceedances": 9,
+          "after_first_30s_p95_abs_err_kw": 25.3151,
+          "blocks": [
+            {
+              "block": 72,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -568.32,
+              "after_first_30s_error_kw": -586.06,
+              "end_soc_pct": 2.85
+            },
+            {
+              "block": 128,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -436.18,
+              "after_first_30s_error_kw": -435.62,
+              "end_soc_pct": 2.82
+            },
+            {
+              "block": 172,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -673.88,
+              "after_first_30s_error_kw": -676.88,
+              "end_soc_pct": 2.82
+            },
+            {
+              "block": 176,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -199.34,
+              "after_first_30s_error_kw": -157.92,
+              "end_soc_pct": 4.57
+            },
+            {
+              "block": 220,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -528.75,
+              "after_first_30s_error_kw": -546.88,
+              "end_soc_pct": 3.0
+            },
+            {
+              "block": 264,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -481.18,
+              "after_first_30s_error_kw": -497.69,
+              "end_soc_pct": 3.12
+            },
+            {
+              "block": 268,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -251.98,
+              "after_first_30s_error_kw": -207.85,
+              "end_soc_pct": 4.32
+            },
+            {
+              "block": 272,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -145.72,
+              "after_first_30s_error_kw": -101.82,
+              "end_soc_pct": 5.07
+            },
+            {
+              "block": 276,
+              "classification": "UNCLASSIFIED_DEVIATION",
+              "full_block_error_kw": -134.45,
+              "after_first_30s_error_kw": -88.26,
+              "end_soc_pct": 5.43
+            }
+          ]
+        },
+        "contract_verdict": "ABSTAIN",
+        "reasons": [
+          "NO_ACCEPTED_FAT_SAT_CONTRACT",
+          "TOTAL_MEASUREMENT_UNCERTAINTY_NOT_ESTABLISHED",
+          "RAMP_TRANSITION_WINDOW_CONTRACT_AMBIGUITY",
+          "TIMEZONE_HEADER_METADATA_CONFLICT",
+          "SCHEDULE_MEASUREMENT_CALENDAR_MISMATCH",
+          "BMS_UNIT_SOC_ZERO_DROPOUT"
+        ]
+      }
+    ]
+  }
+}

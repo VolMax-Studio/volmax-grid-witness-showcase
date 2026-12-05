@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1150" viewBox="0 0 1800 1150">
+<rect width="1800" height="1150" fill="#101E2B"/>
+<rect x="64" y="49" width="8" height="29" rx="0" fill="#75E4CA"/>
+<text x="90" y="68.75" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">VOLMAX STUDIO LAB</text>
+<text x="1180" y="67.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">INDEPENDENT VERIFICATION / BESS field data</text>
+<text x="64" y="179.30" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="70" font-weight="700">Response Is Not Compliance</text>
+<text x="68" y="248.12" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="400">Three real battery datasets: what the measurements show, and what they cannot prove</text>
+<rect x="64" y="300" width="540" height="470" rx="16" fill="#1B2C3B"/>
+<text x="90" y="349.70" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700">EPFL campus BESS</text>
+<text x="90" y="389.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">50 kHz point-on-wave, 6 captures</text>
+<text x="90" y="457.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">0 → +500 kW step:</text>
+<text x="90" y="510.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">+490.6 kW observed change</text>
+<text x="90" y="562.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">10–90 % rise: 0.84 s</text>
+<rect x="90" y="640" width="488" height="2" rx="0" fill="#3B5061"/>
+<text x="90" y="678.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Contract verdict</text>
+<text x="90" y="720.86" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700">ABSTAIN</text>
+<text x="90" y="754.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">No command timestamp in the data</text>
+<rect x="629" y="300" width="540" height="470" rx="16" fill="#1B2C3B"/>
+<text x="655" y="349.70" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700">AEMO BLYTHB1</text>
+<text x="655" y="389.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">4 s SCADA vs FPP reference, 12 h</text>
+<text x="655" y="457.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">9,966 good rows, 834 suspect</text>
+<text x="655" y="510.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">max |measured − reference|</text>
+<text x="655" y="562.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">93.86 MW (13:48:52 NEM)</text>
+<rect x="655" y="640" width="488" height="2" rx="0" fill="#3B5061"/>
+<text x="655" y="678.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Contract verdict</text>
+<text x="655" y="720.86" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700">ABSTAIN</text>
+<text x="655" y="754.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Reference is not an EMS command</text>
+<rect x="1194" y="300" width="540" height="470" rx="16" fill="#1B2C3B"/>
+<text x="1220" y="349.70" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700">RWTH Aachen M5BAT</text>
+<text x="1220" y="389.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">1 s PCC + 4 inverters, 3 days</text>
+<text x="1220" y="457.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">Test 2: r = 0.99985 at shift 0</text>
+<text x="1220" y="510.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">7 / 288 blocks &gt; ±50 kW screen</text>
+<text x="1220" y="562.96" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">5 of 7 drop below it after first 30 s</text>
+<rect x="1220" y="640" width="488" height="2" rx="0" fill="#3B5061"/>
+<text x="1220" y="678.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Contract verdict</text>
+<text x="1220" y="720.86" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700">ABSTAIN</text>
+<text x="1220" y="754.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Screen is illustrative, not a contract</text>
+<text x="68" y="830.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">Rise time is not command-to-output latency. A grid-operator reference trajectory is not an EMS command.</text>
+<text x="68" y="866.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">An illustrative screening band is not a contractual tolerance. Without a contract, a time-stamped command</text>
+<text x="68" y="902.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">ledger and a measurement-uncertainty budget, the compliance question stays open: ABSTAIN, not FAIL.</text>
+<text x="68" y="965.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">Sources: DESL-EPFL point-on-wave data (no reuse licence declared; figures not reproduced); AEMO FPP data (AEMO</text>
+<text x="68" y="999.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">copyright, used with attribution under AEMO permissions); RWTH Aachen M5BAT dataset (CC BY 4.0, doi:10.18154/RWTH-2025-06555).</text>
+<rect x="64" y="1040" width="1672" height="2" rx="0" fill="#3B5061"/>
+<text x="64" y="1079.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">Public summary of a private VolMax workbench study (20 Nov 2026)  •  Exploratory S0 results, no independent review</text>
+<text x="64" y="1111.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">Not a grid-code compliance assessment  •  No live control</text>
+</svg>
